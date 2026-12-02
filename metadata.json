@@ -1,0 +1,6 @@
+{
+  "name": "CreaseLive",
+  "description": "Real-time live cricket score tracker with ball-by-ball updates, detailed scorecards, and player career statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

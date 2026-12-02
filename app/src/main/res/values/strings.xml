@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CreaseLive</string>
+    <string name="nav_live_matches">Matches</string>
+    <string name="nav_players">Players</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="action_refresh">Refresh scores</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_favorite">Toggle favorite</string>
+    <string name="live_badge">LIVE</string>
+    <string name="auto_refresh_label">Auto-refresh 15s</string>
+    <string name="error_no_api_key_hint">Showing live public feed. Add CRICKET_API_KEY in AI Studio Secrets for full CricketData scorecards &amp; career player stats.</string>
+</resources>
